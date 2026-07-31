@@ -1,0 +1,24 @@
+---
+import { sedes } from "../../data/site";
+---
+
+<section class="bg-navy-900">
+  <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="grid gap-6 sm:grid-cols-2">
+      {sedes.map((sede, i) => (
+        <div data-reveal style={`transition-delay: ${i * 100}ms`} class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-6">
+          <span class="flex h-11 w-11 flex-none items-center justify-center rounded-full bg-gold-500 text-navy-950">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          </span>
+          <div>
+            <p class="font-display font-semibold text-white">Sede {sede.ciudad}</p>
+            <p class="text-sm text-ink-300">{sede.direccion}</p>
+            <a href={`tel:${sede.telefono}`} class="text-sm font-medium text-gold-400 hover:text-gold-300">
+              {sede.telefonoDisplay}
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

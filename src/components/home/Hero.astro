@@ -1,0 +1,101 @@
+---
+import { site } from "../../data/site";
+import { images } from "../../data/images";
+---
+
+<section class="relative overflow-hidden bg-navy-950 pb-24">
+  <img
+    src={images.serviciosHero}
+    alt=""
+    class="absolute inset-0 h-full w-full object-cover object-top"
+  />
+  <div class="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/70 to-transparent"></div>
+  <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy-950 to-transparent"></div>
+
+  <div class="relative mx-auto grid max-w-7xl gap-8 px-4 pt-20 sm:px-6 lg:min-h-[640px] lg:grid-cols-2 lg:items-center lg:gap-12 lg:px-8 lg:pt-0">
+    <div class="relative z-10 text-center lg:text-left">
+      <p data-reveal class="text-sm font-semibold uppercase tracking-[0.25em] text-gold-400">
+        Bogotá · Medellín
+      </p>
+      <h1
+        data-reveal
+        style="transition-delay: 100ms"
+        class="mt-5 font-display text-4xl font-semibold leading-tight text-white sm:text-6xl"
+      >
+        Tu abogado, a una llamada de distancia
+      </h1>
+      <p
+        data-reveal
+        style="transition-delay: 200ms"
+        class="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-ink-300 lg:mx-0"
+      >
+        Derecho inmobiliario, comercial, laboral y start ups. Resolvemos tu caso con claridad.
+      </p>
+      <div
+        data-reveal
+        style="transition-delay: 300ms"
+        class="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start"
+      >
+        <a
+          href="/contacto#agenda"
+          class="w-full rounded-full bg-gold-500 px-8 py-4 text-sm font-semibold text-navy-950 shadow-lg shadow-gold-500/20 transition hover:-translate-y-0.5 hover:bg-gold-400 sm:w-auto"
+        >
+          Agenda tu consulta
+        </a>
+        <a
+          href={site.whatsappHref}
+          class="flex w-full items-center justify-center gap-2 rounded-full border border-white/30 px-8 py-4 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-white/10 sm:w-auto"
+        >
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.13-2.9-7C17.18 3.03 14.7 2 12.04 2z"/>
+          </svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Retrato: solo en desktop, para que la cara nunca se corte en pantallas chicas -->
+    <div class="relative hidden h-[640px] lg:block">
+      <div class="absolute bottom-0 left-1/2 h-[85%] w-[85%] -translate-x-1/2 rounded-full bg-gold-500/20 blur-3xl"></div>
+      <img
+        src="/hyg/kevin-cutout.png"
+        alt="Kevin Hoyos, abogado de H&G Abogados"
+        class="absolute bottom-0 left-1/2 h-full w-auto -translate-x-1/2 object-contain object-bottom [filter:drop-shadow(0_20px_25px_rgb(0_0_0_/_0.4))_drop-shadow(0_8px_10px_rgb(0_0_0_/_0.3))]"
+      />
+    </div>
+  </div>
+
+  <div
+    data-reveal
+    style="transition-delay: 400ms"
+    class="absolute inset-x-4 -bottom-10 z-10 mx-auto grid max-w-5xl grid-cols-1 gap-px overflow-hidden rounded-2xl bg-white shadow-2xl sm:grid-cols-3"
+  >
+    <a href={`tel:${site.phoneHref}`} class="flex items-center gap-3 px-6 py-5 transition hover:bg-ink-100">
+      <span class="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-navy-900 text-gold-400">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.98.8l1 5a1 1 0 01-.27.9L7.4 12.4a12 12 0 006.2 6.2l1.6-1.6a1 1 0 01.9-.27l5 1a1 1 0 01.8.98V21a2 2 0 01-2 2h-1C10.16 23 1 13.84 1 3V2" /></svg>
+      </span>
+      <div class="text-left">
+        <p class="text-xs text-ink-500">Llámanos</p>
+        <p class="text-sm font-semibold text-navy-950">{site.phoneDisplay}</p>
+      </div>
+    </a>
+    <a href="/servicios" class="flex items-center gap-3 px-6 py-5 transition hover:bg-ink-100">
+      <span class="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-navy-900 text-gold-400">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H5a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2v-4M9 5a2 2 0 012-2h6a2 2 0 012 2v6a2 2 0 01-2 2H9a2 2 0 01-2-2V9a2 2 0 012-2h6" /></svg>
+      </span>
+      <div class="text-left">
+        <p class="text-xs text-ink-500">Explora</p>
+        <p class="text-sm font-semibold text-navy-950">Áreas de práctica</p>
+      </div>
+    </a>
+    <a href="/contacto" class="flex items-center gap-3 px-6 py-5 transition hover:bg-ink-100">
+      <span class="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-navy-900 text-gold-400">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+      </span>
+      <div class="text-left">
+        <p class="text-xs text-ink-500">Sedes</p>
+        <p class="text-sm font-semibold text-navy-950">Bogotá y Medellín</p>
+      </div>
+    </a>
+  </div>
+</section>

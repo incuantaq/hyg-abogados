@@ -1,0 +1,63 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import { team } from "../data/site";
+import { categories } from "../data/services";
+import { images, categoryImages } from "../data/images";
+---
+
+<Layout
+  title="Nosotros"
+  description="Conoce al equipo de H&G Abogados: abogados especializados en derecho inmobiliario, comercial, laboral y start up."
+>
+  <PageHero
+    eyebrow="Quiénes somos"
+    title="Servicios de calidad que generan confianza"
+    description="Abogados graduados de las universidades más reconocidas del país, con posgrados en Europa."
+    image={images.nosotrosHero}
+  />
+
+  <section class="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+    <h2 class="font-display text-2xl font-semibold text-navy-950">Nuestro equipo</h2>
+    <div class="mt-8 grid gap-6 sm:grid-cols-2">
+      {team.map((member) => (
+        <div class="group overflow-hidden rounded-2xl border border-ink-100">
+          <div class="relative aspect-[4/5] overflow-hidden bg-navy-900">
+            {member.photo ? (
+              <img
+                src={member.photo}
+                alt={member.name}
+                class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105"
+              />
+            ) : (
+              <div class="flex h-full w-full items-center justify-center">
+                <span class="font-display text-6xl font-semibold text-gold-400">{member.name.charAt(0)}</span>
+              </div>
+            )}
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/5 to-transparent"></div>
+            <div class="absolute inset-x-0 bottom-0 p-5">
+              <h3 class="font-display text-lg font-semibold text-white">{member.name}</h3>
+              <p class="mt-1 text-xs font-medium uppercase tracking-wide text-gold-400">{member.role}</p>
+            </div>
+          </div>
+          <p class="p-6 text-sm leading-relaxed text-ink-500">{member.bio}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="bg-mist-100">
+    <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
+      <h2 class="font-display text-2xl font-semibold text-navy-950">Nuestras áreas de práctica</h2>
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {categories.map((cat) => (
+          <a href={`/servicios#${cat.slug}`} class="group relative flex h-48 items-end overflow-hidden rounded-xl">
+            <img src={categoryImages[cat.slug]} alt="" class="absolute inset-0 h-full w-full object-cover object-top transition duration-700 group-hover:scale-110" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/30 to-transparent"></div>
+            <h3 class="relative p-5 font-display font-semibold text-white">{cat.title}</h3>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

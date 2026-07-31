@@ -37,9 +37,9 @@ export const team = [
     photo: "/hyg/team-kevin.jpg",
   },
   {
-    name: "Jorge Gómez Hernández",
-    role: "Derecho inmobiliario, comercial y start up",
-    bio: "Abogado del Politécnico Gran Colombiano con especialización en responsabilidad empresarial público y privada. Máster en derecho al consumidor de la Universidad de Valencia.",
+    name: "Alexandra De Goyeneche",
+    role: "Abogada Senior | Especialista en Derecho Inmobiliario, Comercial y Penal",
+    bio: "",
     photo: null,
   },
 ];

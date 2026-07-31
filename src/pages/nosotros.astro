@@ -40,7 +40,7 @@ import { images, categoryImages } from "../data/images";
               <p class="mt-1 text-xs font-medium uppercase tracking-wide text-gold-400">{member.role}</p>
             </div>
           </div>
-          <p class="p-6 text-sm leading-relaxed text-ink-500">{member.bio}</p>
+          {member.bio && <p class="p-6 text-sm leading-relaxed text-ink-500">{member.bio}</p>}
         </div>
       ))}
     </div>

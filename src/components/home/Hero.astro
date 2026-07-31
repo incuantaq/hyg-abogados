@@ -5,15 +5,14 @@ import { images } from "../../data/images";
 
 <section class="relative overflow-hidden bg-navy-950 pb-24">
   <img
-    src={images.serviciosHero}
+    src={images.heroBanner}
     alt=""
-    class="absolute inset-0 h-full w-full object-cover object-top"
+    class="absolute inset-0 h-full w-full object-cover"
   />
-  <div class="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/70 to-transparent"></div>
   <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy-950 to-transparent"></div>
 
-  <div class="relative mx-auto grid max-w-7xl gap-8 px-4 pt-20 sm:px-6 lg:min-h-[640px] lg:grid-cols-2 lg:items-center lg:gap-12 lg:px-8 lg:pt-0">
-    <div class="relative z-10 text-center lg:text-left">
+  <div class="relative mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:flex lg:min-h-[640px] lg:items-center lg:px-8 lg:pt-0">
+    <div class="relative z-10 max-w-xl text-center lg:text-left">
       <p data-reveal class="text-sm font-semibold uppercase tracking-[0.25em] text-gold-400">
         Bogotá · Medellín
       </p>
@@ -52,16 +51,6 @@ import { images } from "../../data/images";
           WhatsApp
         </a>
       </div>
-    </div>
-
-    <!-- Retrato: solo en desktop, para que la cara nunca se corte en pantallas chicas -->
-    <div class="relative hidden h-[640px] lg:block">
-      <div class="absolute bottom-0 left-1/2 h-[85%] w-[85%] -translate-x-1/2 rounded-full bg-gold-500/20 blur-3xl"></div>
-      <img
-        src="/hyg/kevin-cutout.png"
-        alt="Kevin Hoyos, abogado de H&G Abogados"
-        class="absolute bottom-0 left-1/2 h-full w-auto -translate-x-1/2 object-contain object-bottom [filter:drop-shadow(0_20px_25px_rgb(0_0_0_/_0.4))_drop-shadow(0_8px_10px_rgb(0_0_0_/_0.3))]"
-      />
     </div>
   </div>
 

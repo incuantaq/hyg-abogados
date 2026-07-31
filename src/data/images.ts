@@ -9,10 +9,9 @@ function unsplash(id: string, w = 1600) {
   return `https://images.unsplash.com/${id}?w=${w}&q=80&auto=format&fit=crop`;
 }
 
-// Hero: retrato real de Kevin (sin video), fondo de librero/oficina.
-export const heroPortrait = "/hyg/hero-portrait.jpg";
-
 export const images = {
+  // Hero del home: banner ya compuesto (Kevin + oficina), provisto por el cliente.
+  heroBanner: "/hyg/hero-banner.jpg",
   // Hero de /nosotros: sala de espera de la oficina real
   nosotrosHero: "/hyg/nosotros-hero.jpg",
   // Hero de /servicios: sala de juntas real, con diplomas en la pared
